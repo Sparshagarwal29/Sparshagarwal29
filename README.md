@@ -27,17 +27,3 @@
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sparsh-agarwal-8751aa330)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sparshagarwal2909@gmail.com)
 
-## 🎯 Current Focus
-- 🚀 **SQUDIFY** - Building a platform to connect hackathon enthusiasts! The idea: help teams find the right members and discover exciting projects to join
-  - 🔧 **Tech Stack:** React.js • FastAPI • PostgreSQL
-  - 📊 **Status:** Just getting started - planning and early development
-  - 💡 **Vision:** Team profiles, member discovery, skill-based matching
-
-- 🧠 **Daily DSA Practice** - Strengthening problem-solving fundamentals
-  - 📚 **Focus Areas:** Arrays, Strings, Trees, Dynamic Programming
-  - 🎯 **Goal:** Building strong algorithmic thinking for better code
-  
-- 🌱 **Learning Journey:** Balancing project development with CS fundamentals
-
----
-⭐️ From [SparshagarWal29](https://github.com/SparshagarWal29)
